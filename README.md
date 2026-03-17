@@ -26,7 +26,7 @@ A collection of production-ready web scraping tools built with Python. Includes 
 ### Install locally
 
 ```bash
-git clone https://github.com/yourusername/web-scraper-toolkit.git
+git clone https://github.com/detih2/web-scraper-toolkit.git
 cd web-scraper-toolkit
 python -m venv venv
 source venv/bin/activate
